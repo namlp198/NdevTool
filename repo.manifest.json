@@ -1,0 +1,10 @@
+{
+  "type": "app",
+  "languages": [
+    "typescript",
+    "powershell",
+    "shell"
+  ],
+  "docs": {},
+  "lintExclude": []
+}

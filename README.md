@@ -8,6 +8,10 @@ NdevTool là ứng dụng desktop hỗ trợ lập trình viên điều phối v
 
 ---
 
+## Purpose
+
+Ứng dụng desktop (Electron) điều phối các AI coding agent chạy dòng lệnh, có chế độ ngụy trang nội dung trên màn hình và đồng bộ bàn giao phiên giữa nhiều máy.
+
 ## 1. Tính năng nổi bật
 
 - 🛡️ **Ngụy trang mã nguồn trực tiếp (Real-time Stealth Encryption):** Gõ tiếng Việt hoặc văn bản thông thường nhưng trên màn hình hiển thị code Rust Kernel, C++ Vulkan hoặc Assembly hex. Giữ phím `Alt` (hoặc phím tắt cấu hình riêng) để xem văn bản thật.
@@ -89,3 +93,14 @@ NdevTool/
 
 ## 5. Giấy phép
 Dự án được phân phối dưới giấy phép MIT.
+
+## Build and run
+
+```bash
+npm install
+npm run dev              # Vite
+npm run electron         # build phần Electron rồi mở app
+npm run build            # build giao diện
+npm run build:electron   # build main và preload
+npm run deploy           # đóng gói
+```
